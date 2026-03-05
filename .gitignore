@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local environments
+.env
+
+# Test logs
+latency_test_log.json
+
+# Models
+temp_onnx_fp32/
+onnx_model/
